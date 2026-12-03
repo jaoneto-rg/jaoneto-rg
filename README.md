@@ -74,6 +74,9 @@ A mobile productivity app built with **React Native (Expo)** and Supabase. Inclu
 <a href="mailto:contatojmendonca@gmail.com">
   <img src="https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white" alt="Email"/>
 </a>
+<a href="https://resume-six-nu-83.vercel.app/" target="_blank">
+  <img src="https://img.shields.io/badge/Portfolio-111111?style=flat&logo=vercel&logoColor=white" alt="Portfolio"/>
+</a>
 
 ---
 
