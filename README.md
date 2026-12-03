@@ -59,15 +59,6 @@ End-to-end e-commerce project built with **Next.js, React, TypeScript, Supabase,
 
 A mobile productivity app built with **React Native (Expo)** and Supabase. Includes typed forms with Zod and React Hook Form, state management with Zustand, Expo Router navigation, bilingual support, and a GitHub Actions / EAS Build pipeline.
 
-## 💼 Experience
-
-**Frontend Developer · Agill** · Aug 2024 – Nov 2025
-
-Built and maintained Vue.js interfaces with JavaScript and TypeScript, integrated REST APIs, and contributed to component architecture and internal system modernization.
-
-**Full-Stack Developer · Freelance**
-
-Delivered web and mobile projects across the stack, including Laravel-based applications and the projects featured above.
 
 ## 🎓 Education & Languages
 
